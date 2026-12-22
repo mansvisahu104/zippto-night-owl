@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Zippto Night Owl — 1-Page CFO Memo</title>
+<style>
+  @page { size: A4; margin: 8mm 11mm; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: #0f172a; margin: 0; font-size: 7.9pt; line-height: 1.28; }
+  .hdr { display:flex; justify-content:space-between; align-items:flex-end; border-bottom: 2.5px solid #0f172a; padding-bottom: 4px; margin-bottom: 6px; }
+  .hdr h1 { font-size: 14.5pt; margin: 0; letter-spacing: -0.3px; }
+  .hdr .sub { color: #475569; font-size: 7.6pt; margin-top: 1px; }
+  .meta { text-align:right; font-size: 7.2pt; color: #475569; line-height: 1.28; }
+  .decision { background:#0f172a; color:#f8fafc; border-left: 4px solid #f59e0b; padding: 6px 9px; border-radius: 4px; margin-bottom: 6px; }
+  .decision .tag { color:#fbbf24; font-weight:700; font-size:6.8pt; text-transform:uppercase; letter-spacing:0.8px; }
+  .decision p { margin: 2px 0 0; font-size: 8.1pt; line-height: 1.28; }
+  .kpis { display:grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-bottom: 6px; }
+  .kpi { border:1px solid #cbd5e1; border-radius:4px; padding:4px 6px; background:#f8fafc; }
+  .kpi .lbl { font-size:6.4pt; color:#64748b; text-transform:uppercase; font-weight:600; }
+  .kpi .val { font-size:11.5pt; font-weight:800; color:#0f172a; margin-top:1px; }
+  .kpi .note { font-size:6.4pt; color:#475569; }
+  h2 { font-size: 9pt; margin: 6px 0 2.5px; color:#0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5px; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 6px; align-items:start; margin: 2px 0; }
+  ul { margin: 2px 0 3px; padding-left: 14px; }
+  li { margin-bottom: 1.8px; }
+  ol li { margin-bottom: 2.2px; }
+  table { width:100%; border-collapse: collapse; font-size: 7.3pt; margin-top: 2px; }
+  th { background:#f1f5f9; text-align:left; padding:2.5px 5px; border-bottom:1.5px solid #cbd5e1; font-weight:700; }
+  td { padding:2.4px 5px; border-bottom:1px solid #e2e8f0; }
+  code { background:#f1f5f9; padding:0px 2px; border-radius:2px; font-size:7pt; font-family:Consolas,monospace; }
+  .num { text-align:right; font-variant-numeric: tabular-nums; }
+  .bad { color:#b91c1c; font-weight:700; }
+  .good { color:#15803d; font-weight:700; }
+  .foot { margin-top: 5px; border-top: 1px solid #cbd5e1; padding-top: 3px; font-size: 6.7pt; color: #64748b; display:flex; justify-content:space-between; }
+</style></head><body>
+
+<div class="hdr">
+  <div>
+    <h1>MEMORANDUM — Zippto Night Owl</h1>
+    <div class="sub">8-Week Post-Launch Financial &amp; Experiment Review (28 Sep – 22 Nov 2026)</div>
+  </div>
+  <div class="meta">
+    <b>TO:</b> CFO &amp; Executive Leadership<br>
+    <b>FROM:</b> Data Analytics<br>
+    <b>DATA:</b> 316,981 cleaned delivered orders (16 wks)
+  </div>
+</div>
+
+<div class="decision">
+  <div class="tag">Recommendation · Keep Night Owl, Pivot the Model</div>
+  <p><b>Do NOT shut down Night Owl — and do NOT roll out free delivery.</b> End the ₹25 delivery-fee waiver immediately, keep 4 night stores open in Bengaluru &amp; Mumbai, and consolidate Hyderabad &amp; Gurugram from 4 → 2 night hubs (plus cut night refunds). On exact 8-week economics, this flips a <b>−₹6.32L loss (−₹41.0L/yr)</b> into <b>+₹1.47L profit (+₹9.5L/yr run-rate)</b> — up to <b>+₹11.3L/yr</b> with refund parity — without killing a sticky 85.7%-repeat habit.</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="lbl">Night CM / Order (Loaded)</div><div class="val bad">−₹21.52</div><div class="note">Var CM +₹48.71 · Store −₹70.23</div></div>
+  <div class="kpi"><div class="lbl">8-Week Night Loss</div><div class="val bad">−₹6.32L</div><div class="note">−₹41.0L/yr (−₹46.5L ref-adj)</div></div>
+  <div class="kpi"><div class="lbl">Free-Delivery Lift (W9–16)</div><div class="val">+14.9%</div><div class="note">W16: -0.03% (p=0.99) · Var CM −₹12.48/u</div></div>
+  <div class="kpi"><div class="lbl">Night Repeat Rate (≥2)</div><div class="val good">85.7%</div><div class="note">7,687 / 8,968 users · 3.27 ord/u</div></div>
+</div>
+
+<h2>Three Pieces of Evidence Behind the Decision</h2>
+<ol style="margin:2px 0 4px; padding-left:16px;">
+  <li><b>Store density — not unit economics — drives the loss.</b> Before fixed night-store overhead (₹2,300/store-night), every city earns nearly identical positive variable margin (<b>₹47.7–₹49.7/order</b>; overall <b>+₹48.71</b>). Losses cluster in low-density hubs: <b>Gurugram (−₹2.65L) and Hyderabad (−₹2.64L) generate 83.8% of total night losses</b> at just 22.6–23.4 orders/store-night, vs 45.0 in Bengaluru (where store <code>SBEN01</code> is already profitable at +₹0.25/order). Overall break-even is <b>47.2 orders/store-night</b> (or <b>37.1</b> when all users pay the ₹25 fee — already cleared by Bengaluru &amp; Mumbai).</li>
+  <li><b>Free delivery destroys margin and its lift evaporated by Week 16.</b> Across 42,000 randomised users (SRM p=0.34), waiving the ₹25 fee raised night orders/user by <b>+14.86%</b> (p=1.66e-10) with <b>zero AOV lift</b> (₹476 vs ₹475, p=0.71) and <b>no significant new-user conversion lift</b> (21.5% vs 21.2%, p=0.38). Worse, variable CM/user plunged <b>−₹12.48 (−31.0%, p&lt;0.0001)</b> — costing <b>₹129 per incremental order</b>. Weekly lift decayed at <b>-4.26 pp/week (p=0.0022)</b>, from <b>+36.6% in W9 to -0.03% in W16</b>.</li>
+  <li><b>Growth's daytime "habit halo" claim is not supported — but night repeat is genuinely strong.</b> Night users appear to order +0.1% more during the day post-launch, but Difference-in-Differences vs pre-launch W1–W8 shows <b>−0.05 orders/user (p=0.09)</b>, and the randomised experiment shows no significant day spillover (<b>+0.039 orders/user, p=0.13</b>). Within the night window itself, <b>85.7%</b> repeat (3.27 orders/user) — even in Control (83.3%) — proving organic demand exists at paid delivery.</li>
+</ol>
+
+<div class="grid2">
+  <div><svg viewBox="0 0 360 138" width="100%" style="max-width:360px;display:block;margin:8px auto;" xmlns="http://www.w3.org/2000/svg" font-family="Inter,Segoe UI,Arial,sans-serif"><text x="60" y="20" font-size="13" font-weight="700" fill="#0f172a">Night CM / Order by City (Current)</text><line x1="60" y1="90.0" x2="338" y2="90.0" stroke="#e2e8f0" stroke-width="1"/><text x="52" y="94.0" font-size="10" fill="#64748b" text-anchor="end">₹-60</text><line x1="60" y1="76.0" x2="338" y2="76.0" stroke="#e2e8f0" stroke-width="1"/><text x="52" y="80.0" font-size="10" fill="#64748b" text-anchor="end">₹-45</text><line x1="60" y1="62.0" x2="338" y2="62.0" stroke="#e2e8f0" stroke-width="1"/><text x="52" y="66.0" font-size="10" fill="#64748b" text-anchor="end">₹-30</text><line x1="60" y1="48.0" x2="338" y2="48.0" stroke="#e2e8f0" stroke-width="1"/><text x="52" y="52.0" font-size="10" fill="#64748b" text-anchor="end">₹-15</text><line x1="60" y1="34.0" x2="338" y2="34.0" stroke="#e2e8f0" stroke-width="1"/><text x="52" y="38.0" font-size="10" fill="#64748b" text-anchor="end">₹0</text><line x1="60" y1="34.0" x2="338" y2="34.0" stroke="#334155" stroke-width="1.2"/><rect x="74.6" y="34.0" width="40.3" height="1.6" rx="3" fill="#f59e0b"/><text x="94.8" y="48.6" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">−₹1.77</text><text x="94.8" y="108.0" font-size="10" fill="#334155" text-anchor="middle">Bengaluru</text><rect x="144.1" y="34.0" width="40.3" height="8.7" rx="3" fill="#ea580c"/><text x="164.2" y="55.7" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">−₹9.41</text><text x="164.2" y="108.0" font-size="10" fill="#334155" text-anchor="middle">Mumbai</text><rect x="213.6" y="34.0" width="40.3" height="46.9" rx="3" fill="#dc2626"/><text x="233.8" y="93.9" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">−₹50.65</text><text x="233.8" y="108.0" font-size="10" fill="#334155" text-anchor="middle">Gurugram</text><rect x="283.1" y="34.0" width="40.3" height="48.3" rx="3" fill="#991b1b"/><text x="303.2" y="95.3" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">−₹52.14</text><text x="303.2" y="108.0" font-size="10" fill="#334155" text-anchor="middle">Hyderabad</text></svg></div>
+  <div><svg viewBox="0 0 360 138" width="100%" style="max-width:360px;display:block;margin:8px auto;" xmlns="http://www.w3.org/2000/svg" font-family="Inter,Segoe UI,Arial,sans-serif"><text x="58" y="18" font-size="13" font-weight="700" fill="#0f172a">Free-Delivery Lift Decay (W9 → W16)</text><line x1="58" y1="96.0" x2="336" y2="96.0" stroke="#e2e8f0" stroke-width="1"/><text x="50" y="100.0" font-size="10" fill="#64748b" text-anchor="end">-12.0%</text><line x1="58" y1="82.5" x2="336" y2="82.5" stroke="#e2e8f0" stroke-width="1"/><text x="50" y="86.5" font-size="10" fill="#64748b" text-anchor="end">4.5%</text><line x1="58" y1="69.0" x2="336" y2="69.0" stroke="#e2e8f0" stroke-width="1"/><text x="50" y="73.0" font-size="10" fill="#64748b" text-anchor="end">21.0%</text><line x1="58" y1="55.5" x2="336" y2="55.5" stroke="#e2e8f0" stroke-width="1"/><text x="50" y="59.5" font-size="10" fill="#64748b" text-anchor="end">37.6%</text><line x1="58" y1="42.0" x2="336" y2="42.0" stroke="#e2e8f0" stroke-width="1"/><text x="50" y="46.0" font-size="10" fill="#64748b" text-anchor="end">54.1%</text><line x1="58" y1="86.2" x2="336" y2="86.2" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,3"/><polygon points="58.0,48.2 97.7,56.4 137.4,69.6 177.1,67.5 216.9,71.1 256.6,69.2 296.3,73.4 336.0,80.1 336.0,92.3 296.3,86.7 256.6,82.7 216.9,84.6 177.1,81.3 137.4,83.0 97.7,71.6 58.0,64.4" fill="#d97706" fill-opacity="0.14"/><polyline points="58.0,56.3 97.7,64.0 137.4,76.3 177.1,74.4 216.9,77.9 256.6,76.0 296.3,80.1 336.0,86.2" fill="none" stroke="#d97706" stroke-width="2.6"/><circle cx="58.0" cy="56.3" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="62.0" y="47.3" font-size="9" font-weight="700" fill="#0f172a" text-anchor="start">36.6%</text><circle cx="97.7" cy="64.0" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="97.7" y="55.0" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">27.2%</text><circle cx="137.4" cy="76.3" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="137.4" y="67.3" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">12.0%</text><circle cx="177.1" cy="74.4" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="177.1" y="65.4" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">14.4%</text><circle cx="216.9" cy="77.9" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="216.9" y="68.9" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">10.2%</text><circle cx="256.6" cy="76.0" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="256.6" y="67.0" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">12.5%</text><circle cx="296.3" cy="80.1" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="296.3" y="71.1" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">7.5%</text><circle cx="336.0" cy="86.2" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/><text x="332.0" y="77.2" font-size="9" font-weight="700" fill="#0f172a" text-anchor="end">-0.0%</text><text x="58.0" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W9</text><text x="97.7" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W10</text><text x="137.4" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W11</text><text x="177.1" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W12</text><text x="216.9" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W13</text><text x="256.6" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W14</text><text x="296.3" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W15</text><text x="336.0" y="114.0" font-size="10" fill="#334155" text-anchor="middle">W16</text></svg></div>
+</div>
+
+<h2>Bridge from Current −₹6.32L to Profitable Steady State (8-Week Basis)</h2>
+<table>
+  <thead><tr><th>Step / Action</th><th>Scope</th><th class="num">8-Wk CM Impact</th><th>Owner / Target KPI</th></tr></thead>
+  <tbody>
+    <tr><td><b>Current Baseline (W9–W16 actual)</b></td><td>16 stores, 50% free delivery</td><td class="num bad">−₹6.32L</td><td>−₹41.0L/yr run-rate</td></tr>
+    <tr><td><b>1. Sunset ₹25 free delivery</b></td><td>All 4 cities (100% paid ₹25 fee)</td><td class="num good">+₹2.63L</td><td>Growth · Var CM/user ≥ ₹40</td></tr>
+    <tr><td><b>2. Consolidate night hubs (4 → 2/city)</b></td><td>Hyderabad &amp; Gurugram (−4 stores)</td><td class="num good">+₹5.15L</td><td>Ops · ≥42 orders/store-night</td></tr>
+    <tr><td><b>Core Pivot Subtotal (1 + 2)</b></td><td>12 active night stores (BLR 4, MUM 4, GUR 2, HYD 2)</td><td class="num good"><b>+₹1.47L (+₹9.5L/yr)</b></td><td>Conservative (no halo upside)</td></tr>
+    <tr><td><b>3. Upside: Cut night refunds (2.72%→1.81%)</b></td><td>QA / packing / cold-chain audit</td><td class="num good">+₹0.28L</td><td>Ops · 22% GM saved on refunds</td></tr>
+  </tbody>
+</table>
+
+<h2>Key Risks &amp; Mitigations</h2>
+<ul>
+  <li><b>SLA degradation from hub consolidation (HYD/GUR):</b> Halving night stores increases rider distance — mitigate by keeping a 15–18 min promised SLA (currently 12.5 min avg vs 15 min SLA, 80.3% on-time) and monitoring cancellation/refund spikes weekly.</li>
+  <li><b>Short-term churn after ending free delivery:</b> Ending a 2-month perk could dip volume ~6.4% (3,570 → 3,322 orders/wk in conservative forecast), though W16 lift had already decayed to ~0%. Mitigate with a targeted <i>₹500+ basket threshold</i> rather than unconditional waivers.</li>
+  <li><b>Measurement &amp; external validity:</b> Experiment ran alongside <code>NIGHT15</code> (18.1% promo share, ₹0.70L GM cost); rider pay (₹58/order) excludes idle shift guarantees. Re-test post-consolidation using store-level P&amp;L.</li>
+  <li><b>Data integrity guardrail:</b> Raw feeds mixed UTC (<code>legacy_pos</code>, 30.0%) and IST timestamps, disguised 2,569 duplicates across city spellings/timezones, and lagged refunds by +6h. All future reporting must run on <code>sql/01_clean_and_model.sql</code>.</li>
+</ul>
+
+<div class="foot">
+  <span>Zippto Night Owl · Round 2 Build Submission (M6 Executive Memo)</span>
+  <span>Sources: orders.csv, cost_sheet.json, cost_rider_by_hour.csv, experiment_assignment.csv · SQLite + Python verified</span>
+</div>
+</body></html>

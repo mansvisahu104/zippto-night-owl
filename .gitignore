@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large reproducible artifacts (GitHub >50MB warning / >100MB block)
+# Regenerate locally via: python src/run_pipeline.py
+data/processed/zippto.db
+data/processed/orders_clean.csv
