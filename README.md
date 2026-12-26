@@ -9,12 +9,18 @@ This repository contains the complete, reproducible end-to-end analysis, SQL cle
 - Free delivery lifted night orders/user by **+14.86%** (W9–16, p=1.66e-10), **but destroyed −₹12.48 variable CM/user (p<0.0001)** with zero AOV lift, and its weekly lift **decayed from +36.6% (W9) to −0.03% (W16)**.
 - Daytime halo claim is **not supported** (DiD −0.053 orders/user, p=0.09; RCT DiD +0.039, p=0.13).
 
+## Live Links
+- **Repository:** https://github.com/mansvisahu104/zippto-night-owl
+- **Live Interactive Dashboard (no login):** https://mansvisahu104.github.io/zippto-night-owl/dashboard/index.html
+- **Full Analytics Report PDF (incl. 1-page CFO Memo on Page 2):** https://github.com/mansvisahu104/zippto-night-owl/blob/main/reports/zippto_night_owl_report.pdf
+
 ## Key Deliverables
 | Deliverable | Path |
 |---|---|
 | **1-Page CFO Memo (PDF)** | [`reports/cfo_memo.pdf`](reports/cfo_memo.pdf) |
 | **Full Analytics Report (PDF, M1–M7 + Bonus)** | [`reports/zippto_night_owl_report.pdf`](reports/zippto_night_owl_report.pdf) |
 | **12 Business Questions & SQL Table** | [`reports/answers_table.md`](reports/answers_table.md) |
+| **Walkthrough Prep Notes** | [`docs/walkthrough_notes.md`](docs/walkthrough_notes.md) |
 | **SQL Cleaning & Modeling DDL** | [`sql/01_clean_and_model.sql`](sql/01_clean_and_model.sql) |
 | **SQL Queries (Q1–Q12)** | [`sql/02_business_questions.sql`](sql/02_business_questions.sql) |
 | **Reproducible Analysis Notebook** | [`notebooks/zippto_night_owl_analysis.ipynb`](notebooks/zippto_night_owl_analysis.ipynb) |
@@ -23,17 +29,17 @@ This repository contains the complete, reproducible end-to-end analysis, SQL cle
 
 ## Quick Headline Answers (Q1–Q12)
 1. Delivered orders (16 wks, cleaned): **316,981**
-2. Net GMV by city since launch: **#1 Bengaluru ₹32.12M · #2 Mumbai ₹29.16M · #3 Gurugram ₹17.02M · #4 Hyderabad ₹16.82M**
-3. Night share since launch: **16.89%** (29,343 / 173,726)
+2. Net GMV by city since launch: **#1 Bengaluru ₹32,123,771.74 · #2 Mumbai ₹29,164,027.49 · #3 Gurugram ₹17,017,372.66 · #4 Hyderabad ₹16,815,852.52**
+3. Night share since launch: **16.8904%** (29,343 / 173,726)
 4. AOV (GMV): Night **₹475.08** · Day **₹575.30**
-5. On-time %: Night **80.31%** (15-min SLA) · Day **66.58%** (10-min SLA)
+5. On-time %: Night **80.3122%** (15-min SLA) · Day **66.5840%** (10-min SLA)
 6. CM/order since launch: Night **−₹21.52** (var +₹48.71; refund-adj −₹24.36) · Day **+₹97.17** (refund-adj +₹94.88)
 7. Worst city (CM/night order): **Hyderabad (−₹52.14)**
-8. Night repeat rate (≥2 orders): **85.72%**
-9. Refund rate (refunded GMV / GMV): Night **2.72%** · Day **1.81%**
+8. Night repeat rate (≥2 orders): **85.7159%**
+9. Refund rate (refunded GMV / GMV): Night **2.7188%** · Day **1.8104%**
 10. Duplicate rows removed: **3,702** (1,133 exact raw + 2,569 disguised)
 11. Raw UTC rows: **102,224** (30.04%)
-12. Experiment night orders/user: Free **0.746706** vs Control **0.650129** (**+14.86%** lift)
+12. Experiment night orders/user: Free **0.746706** vs Control **0.650129** (**+14.8550%** lift)
 
 ## Reproduce Locally
 ```bash
@@ -52,6 +58,6 @@ streamlit run dashboard/app.py
 ```
 
 ## Publishing Checklist (Submission)
-1. Create a new **public** GitHub repository and push this folder (`git init && git add . && git commit -m "Zippto Night Owl submission"`).
-2. Share the PDF link directly from GitHub (`.../blob/main/reports/zippto_night_owl_report.pdf` and `.../reports/cfo_memo.pdf`).
-3. Deploy live dashboard via **Streamlit Community Cloud** pointing to `dashboard/app.py` (or enable **GitHub Pages** serving `dashboard/index.html` for instant zero-cold-start access!).
+1. Push `main` to `https://github.com/mansvisahu104/zippto-night-owl` (`git push -u origin main`).
+2. Enable **GitHub Pages**: Settings → Pages → Source: **Deploy from a branch** → `main` / `/ (root)` → Save.
+3. Verify all 3 links in an **Incognito** window before submitting.
